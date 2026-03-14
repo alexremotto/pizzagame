@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PIZZA — Lanza tu Porción</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- ─── NAV ─────────────────────────────────────────────── -->
+  <nav class="navbar">
+    <div class="nav-logo">PIZZA</div>
+    <ul class="nav-links">
+      <li><a href="#game">Targets</a></li>
+      <li><a href="#about">Descubre</a></li>
+      <li><a href="#arte">El Arte</a></li>
+      <li><a href="#tipos">Tipos</a></li>
+      <li><a href="#launcher">Lanzar</a></li>
+    </ul>
+  </nav>
+
+  <!-- ─── SECCIÓN 1: HERO / TARGETS ───────────────────────── -->
+  <section id="game" class="hero">
+    <div class="embers" id="embers"></div>
+
+    <div class="hud">
+      <div class="hud-block">
+        <span class="hud-label">PUNTUACIÓN</span>
+        <span class="hud-value" id="score">0</span>
+      </div>
+      <div class="hud-block">
+        <span class="hud-label">MEJOR</span>
+        <span class="hud-value" id="best">0</span>
+      </div>
+      <div class="hud-block">
+        <span class="hud-label">LANZAMIENTOS</span>
+        <span class="hud-value" id="throws">0</span>
+      </div>
+    </div>
+
+    <div class="targets-layer" id="targets"></div>
+
+    <div class="hero-message" id="heroMessage">
+      <h1 class="hero-title">LANZA<br/><em>tu pizza</em></h1>
+      <p class="hero-subtitle">Baja hasta el final · arrastra la pizza · ¡apunta aquí!</p>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 2: ABOUT ─────────────────────────────────── -->
+  <section id="about" class="about">
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="about-icon">🍕</div>
+        <h3>La Napolitana</h3>
+        <p>Nacida en Nápoles en el siglo XVIII. Masa fina, tomate San Marzano, mozzarella di bufala.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-icon">🔥</div>
+        <h3>Horno de Leña</h3>
+        <p>450 °C durante 90 segundos. Solo el fuego real consigue esa corteza perfecta.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-icon">🌿</div>
+        <h3>Ingredientes Frescos</h3>
+        <p>Albahaca cortada al momento, aceite de oliva virgen extra. Sin atajos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 3: EL ARTE ───────────────────────────────── -->
+  <section id="arte" class="ritual-section">
+    <div class="ritual-inner">
+      <div class="section-eyebrow">Tradición desde 1738</div>
+      <h2 class="section-title">El Arte</h2>
+      <p class="section-sub">Tres pasos. Una obra maestra.</p>
+      <div class="ritual-steps">
+        <div class="ritual-step">
+          <div class="ritual-num">01</div>
+          <div class="ritual-icon">🤌</div>
+          <h3>La Masa</h3>
+          <p>Harina, agua, sal y levadura. Reposo de 24 horas. La paciencia es el ingrediente secreto.</p>
+        </div>
+        <div class="ritual-divider"></div>
+        <div class="ritual-step">
+          <div class="ritual-num">02</div>
+          <div class="ritual-icon">🍅</div>
+          <h3>El Tomate</h3>
+          <p>San Marzano triturado a mano, sin cocinar. Dulce, ácido, perfecto.</p>
+        </div>
+        <div class="ritual-divider"></div>
+        <div class="ritual-step">
+          <div class="ritual-num">03</div>
+          <div class="ritual-icon">🧀</div>
+          <h3>El Queso</h3>
+          <p>Mozzarella fresca en trozos irregulares. Se funde, burbujea, se dora. Magia pura.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 4: TIPOS DE PIZZA ───────────────────────── -->
+  <section id="tipos" class="flavors-section">
+    <div class="flavors-inner">
+      <div class="section-eyebrow">Del horno a tu mesa</div>
+      <h2 class="section-title">Elige la tuya</h2>
+      <p class="section-sub">Cada pizza, una experiencia distinta.</p>
+      <div class="flavors-grid">
+        <div class="flavor-card">
+          <div class="flavor-oreo">🍕</div>
+          <span class="flavor-name">Margherita</span>
+          <span class="flavor-tag">La clásica</span>
+        </div>
+        <div class="flavor-card">
+          <div class="flavor-oreo">🌶️</div>
+          <span class="flavor-name">Pepperoni</span>
+          <span class="flavor-tag">Picante</span>
+        </div>
+        <div class="flavor-card">
+          <div class="flavor-oreo">🧀</div>
+          <span class="flavor-name">4 Quesos</span>
+          <span class="flavor-tag">Intensa</span>
+        </div>
+        <div class="flavor-card">
+          <div class="flavor-oreo">🍖</div>
+          <span class="flavor-name">Prosciutto</span>
+          <span class="flavor-tag">Elegante</span>
+        </div>
+        <div class="flavor-card">
+          <div class="flavor-oreo">🫒</div>
+          <span class="flavor-name">Mediterránea</span>
+          <span class="flavor-tag">Fresca</span>
+        </div>
+        <div class="flavor-card">
+          <div class="flavor-oreo">🌱</div>
+          <span class="flavor-name">Vegana</span>
+          <span class="flavor-tag">Verde</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 5: CTA ───────────────────────────────────── -->
+  <section id="cta" class="cta-section">
+    <div class="cta-content">
+      <h2>¿Lista para volar?</h2>
+      <p>Sigue bajando — la pizza te espera</p>
+      <a class="cta-btn" href="#launcher">Ir al lanzador ↓</a>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 6: LAUNCHER ──────────────────────────────── -->
+  <section id="launcher" class="launcher-section">
+    <div class="launcher-inner">
+      <div class="launcher-header">
+        <p class="launcher-eyebrow">zona de lanzamiento</p>
+        <h2 class="launcher-title">Apunta y dispara</h2>
+        <p class="launcher-sub">Arrastra hacia abajo · suelta para lanzar hacia arriba</p>
+      </div>
+
+      <div class="launcher-stage">
+        <div class="launch-hint" id="launchHint">↑ Toca y arrastra ↑</div>
+        <div class="cookie-wrapper" id="cookieWrapper">
+          <div class="cookie" id="cookie">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <!-- Corteza exterior -->
+              <circle cx="50" cy="50" r="48" fill="#c8750a"/>
+              <!-- Corteza textura -->
+              <circle cx="50" cy="50" r="48" fill="none" stroke="#a05c06" stroke-width="3"/>
+              <!-- Salsa de tomate -->
+              <circle cx="50" cy="50" r="40" fill="#c0392b"/>
+              <!-- Queso mozzarella -->
+              <circle cx="50" cy="50" r="37" fill="#f0e0a0" opacity="0.9"/>
+              <!-- Manchas de queso derretido -->
+              <ellipse cx="42" cy="42" rx="10" ry="8" fill="#f5e8c0" opacity="0.7"/>
+              <ellipse cx="60" cy="38" rx="8" ry="7" fill="#f5e8c0" opacity="0.7"/>
+              <ellipse cx="55" cy="60" rx="11" ry="7" fill="#f5e8c0" opacity="0.7"/>
+              <ellipse cx="36" cy="58" rx="7" ry="9" fill="#f5e8c0" opacity="0.6"/>
+              <!-- Pepperoni -->
+              <circle cx="38" cy="36" r="6" fill="#8b1a1a"/>
+              <circle cx="38" cy="36" r="6" fill="none" stroke="#6b1010" stroke-width="0.5"/>
+              <circle cx="58" cy="32" r="5" fill="#8b1a1a"/>
+              <circle cx="64" cy="52" r="6" fill="#8b1a1a"/>
+              <circle cx="42" cy="62" r="5" fill="#8b1a1a"/>
+              <circle cx="52" cy="50" r="7" fill="#8b1a1a"/>
+              <!-- Albahaca -->
+              <ellipse cx="48" cy="28" rx="3" ry="5" fill="#27ae60" transform="rotate(-20 48 28)"/>
+              <ellipse cx="68" cy="44" rx="3" ry="4" fill="#27ae60" transform="rotate(30 68 44)"/>
+              <ellipse cx="30" cy="50" rx="2.5" ry="4" fill="#27ae60" transform="rotate(-10 30 50)"/>
+              <!-- Texto central -->
+              <text x="50" y="54" text-anchor="middle" font-family="Georgia,serif"
+                    font-size="7" font-weight="bold" fill="rgba(255,255,255,0.85)" letter-spacing="0.5">PIZZA</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="pull-zone">
+          <div class="pull-line"></div>
+          <span class="pull-label">↓ más abajo = más potencia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CANVAS GUÍA ───────────────────────────────────────── -->
+  <canvas id="guideCanvas"></canvas>
+
+  <!-- ─── PARTÍCULAS ───────────────────────────────────────── -->
+  <div id="particleContainer"></div>
+
+  <!-- ─── TOAST ─────────────────────────────────────────────── -->
+  <div class="score-toast" id="scoreToast"></div>
+
+  <script src="js/cookie.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
